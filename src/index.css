@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: rgba(46, 45, 78, 0.9);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none !important;
+  color: #fff !important;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+.tituloHome {
+  display: flex;
+  flex-direction: column;
+}
+
+#tituloSidebar {
+  margin-bottom: 10px;
+  color: #F6C72A;
+  align-self: center;
+}
+
+#subtituloSidebar {
+  margin-bottom: 40px;
+  align-self: center;
+  font-size: 14px;
+}
+
+.sidebar {
+  text-decoration: none !important;
+  background-color: #1F2547;
+  color: #EEE;
+  height: 100vh;
+  width: 350px;
+  padding: 20px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.sidebar nav {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li a {
+  padding: 12px 20px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar ul li a.active {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-link {
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.logout-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+}
+
+.dashboard-content {
+  flex: 1;
+  background-color: #CBCACA;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.image_02 {
+  width: 130px;
+  align-self: center;
+}
+
+.image_03 {
+  width: 30px;
+  align-self: center;
+  margin-right: 15px;
+}
+
+.image_04 {
+  width: 30px;
+  align-self: center;
+  margin-left: 15px;
+}

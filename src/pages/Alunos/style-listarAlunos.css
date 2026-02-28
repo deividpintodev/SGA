@@ -1,0 +1,47 @@
+.page-content {
+  padding: 2rem;
+  display: flex;
+  justify-content: center; 
+}
+
+.custom-card {
+  width: 100%;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.p-card-title {
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 10px 0px 20px 0px;
+}
+
+.p-column-header-content {
+  justify-content: center !important;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.card-table .p-column-header-content,
+.card-table .p-datatable-thead > tr > th,
+.card-table .p-datatable-tbody > tr > td {
+  border: 1px solid #c7c7c7;
+  justify-content: center;
+  text-align: center;
+}
+
+.card-table .p-datatable-tbody > tr:nth-child(even):hover,
+.card-table .p-datatable-tbody > tr:hover {
+  background-color: #c7c7c7;
+  cursor: pointer;
+}
+
+.card-table .p-datatable-thead > tr > th {
+  background-color: #c9c9c9;
+  font-weight: bold;
+  text-align: center;
+}
+
+.card-table .p-datatable-tbody > tr:nth-child(even) {
+  background-color: #f1f1f1;
+}

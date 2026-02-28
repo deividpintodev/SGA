@@ -1,0 +1,47 @@
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-item a,
+.menu-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  color: #fff;
+  text-decoration: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.menu-item a:hover,
+.menu-trigger:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+}
+
+.icon {
+  width: 22px;
+  text-align: center;
+}
+
+.menu-group .submenu {
+  padding-left: 36px;
+}
+
+.submenu li a {
+  display: block;
+  padding: 6px 10px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.submenu a.active {
+  font-weight: bold;
+  color: #4da3ff;
+}
